@@ -42,6 +42,7 @@ No sign-up, no accounts, 16 interface languages.
 - **Strong encryption.** zstd compression and XChaCha20-Poly1305 in 1 MiB chunks. Any tampering, reordering or truncation is detected.
 - **Password on top.** Optional password stretched with Argon2id (64 MiB, 3 passes).
 - **Two-factor protection.** The authenticator secret (Aegis, 2FAS, Bitwarden…) becomes part of the archive key.
+- **Opens ZIP, RAR and 7z.** Browse and extract ZIP, RAR (versions 1.3 to 7, including solid and multi-volume `.part1.rar` / `.r00`), 7z, TAR, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst` and single `.gz`, `.bz2`, `.xz`, `.zst` files, including password-protected ones. Read-only: new archives are always time-locked `.ttar`.
 - **Familiar interface.** A classic archiver window with a file list, toolbar, view, test, add, delete, search and a wizard. Light and dark themes.
 - **Fits into Windows.** The installer associates `.ttar` files and adds “Add to archive” and “Extract here” to the Explorer menu.
 - **Linux.** AppImage, `.deb` package and the `ttar` console tool.
@@ -89,6 +90,8 @@ ttar create letter.ttar docs -u "2030-03-01 12:00" -p --2fa --comment "Open on m
 ttar info letter.ttar
 ttar extract letter.ttar -o out -p --2fa "XXXX XXXX ..."
 ttar test letter.ttar
+ttar list photos.rar          # other formats too: list, extract, test
+ttar extract backup.7z -o out -p
 ```
 
 Dates: `YYYY-MM-DD HH:MM`, `DD.MM.YYYY HH:MM`, RFC 3339 or relative: `+10m`, `+2h`, `+3d`, `+1y`.
