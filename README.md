@@ -54,7 +54,8 @@ No sign-up, no accounts, 16 interface languages.
 |---|---|
 | <img src="screenshots/add.png" alt="Creating an archive"><br>Creating an archive: date, password, 2FA, comment | <img src="screenshots/locked.png" alt="Locked archive"><br>A locked archive with a countdown |
 | <img src="screenshots/totp.png" alt="2FA setup"><br>2FA setup with a QR code | <img src="screenshots/locked_dark.png" alt="Dark theme"><br>Dark theme |
-| <img src="screenshots/open.png" alt="Unlocked archive"><br>An unlocked archive | <img src="screenshots/wizard.png" alt="Wizard"><br>The wizard |
+| <img src="screenshots/trigger.png" alt="Crypto price trigger"><br>TimeTAR Pro: a trigger opens the archive early when Bitcoin reaches a price | <img src="screenshots/open.png" alt="Unlocked archive"><br>An unlocked archive |
+| <img src="screenshots/wizard.png" alt="Wizard"><br>The wizard | |
 
 <p align="center"><img src="screenshots/setup.png" width="560" alt="TimeTAR Setup"><br>TimeTAR Setup installer</p>
 
