@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: FAQ on timetar.org
+    url: https://timetar.org/#faq
+    about: Answers to common questions about time locks, 2FA and triggers.
+  - name: Commercial license and private questions
+    url: https://timetar.org
+    about: Write to support@timetar.org.

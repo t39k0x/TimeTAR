@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in TimeTAR does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please never paste passwords, 2FA secrets or the contents of locked archives here.
+  - type: input
+    id: version
+    attributes:
+      label: TimeTAR version
+      description: Help → About, or `ttar --version`
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (installer)
+        - Windows (portable TimeTAR.exe)
+        - Windows (ttar.exe)
+        - Linux (AppImage)
+        - Linux (.deb)
+        - Linux (ttar)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      placeholder: "Windows 11 24H2 / Ubuntu 24.04"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, what you expected and what you got. Screenshots help.
+    validations:
+      required: true
