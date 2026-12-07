@@ -6,11 +6,17 @@ This agreement covers the TimeTAR software: the TimeTAR program, the TimeTAR Set
 
 ## 1. Personal use is free
 
-You may download, install and use the Software free of charge for personal, non-commercial purposes, on any number of your own devices.
+You may download, install and use the free edition of the Software free of charge for personal, non-commercial purposes, on any number of your own devices. The free edition shows an ad strip and cannot create triggers; it can open any archive, including archives with triggers.
 
-## 2. Commercial use needs a license
+## 2. Paid editions and commercial use
 
-Any use by or for a business, organization or government body, or any use in connection with paid work, services or products, is commercial use. Commercial use requires a separate commercial license. To get one, write to support@timetar.org.
+Paid licenses are sold at https://timetar.org/pricing:
+
+- **Pro**: a one-time license for personal use on up to 3 devices, with triggers and without ads.
+- **Business**: an annual license per seat, required for commercial use. Any use by or for a business, organization or government body, or any use in connection with paid work, services or products, is commercial use.
+- **Enterprise**: an annual license for large teams.
+
+A license key is bound to your devices and is checked by timetar.org. You may not publish, resell or share a key beyond its device limit, or bypass the license check. We may revoke a key that is misused, obtained by fraud or refunded. Payment, refund and device rules are in the terms of use at https://timetar.org/terms.
 
 ## 3. Restrictions
 

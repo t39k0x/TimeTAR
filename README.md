@@ -38,7 +38,7 @@ No sign-up, no accounts, 16 interface languages.
 ## Features
 
 - **drand time lock.** The unlock date is checked against the public [drand](https://drand.love) randomness beacon (League of Entropy), not your computer clock. The key appears on the network at exactly the chosen minute.
-- **Triggers.** An archive can open earlier than its date when a condition is met: a crypto price (about 100 top coins), a wallet balance or an incoming transfer (Bitcoin, Ethereum incl. USDT/USDC, TRON, TON). Conditions are checked and signed by the timetar.org oracle. [More about triggers](https://timetar.org/triggers)
+- **Triggers.** An archive can open earlier than its date when a condition is met: a crypto price (about 100 top coins), a wallet balance or an incoming transfer (Bitcoin, Ethereum incl. USDT/USDC, TRON, TON). Conditions are checked and signed by the timetar.org oracle. Creating triggers needs TimeTAR Pro or Business; any version opens archives with triggers. [More about triggers](https://timetar.org/triggers)
 - **Strong encryption.** zstd compression and XChaCha20-Poly1305 in 1 MiB chunks. Any tampering, reordering or truncation is detected.
 - **Password on top.** Optional password stretched with Argon2id (64 MiB, 3 passes).
 - **Two-factor protection.** The authenticator secret (Aegis, 2FAS, Bitwarden…) becomes part of the archive key.
@@ -96,12 +96,21 @@ Dates: `YYYY-MM-DD HH:MM`, `DD.MM.YYYY HH:MM`, RFC 3339 or relative: `+10m`, `+2
 
 - Bugs and ideas: [open an issue](https://github.com/t39k0x/TimeTAR/issues/new/choose).
 - FAQ: [timetar.org](https://timetar.org/#faq).
-- Commercial licensing and anything else: support@timetar.org.
+- Licenses: [timetar.org/pricing](https://timetar.org/pricing); your keys and devices: [timetar.org/account](https://timetar.org/account).
+- Anything else: support@timetar.org.
 
-## License
+## Editions and license
 
-TimeTAR is proprietary freeware. It is free for personal, non-commercial use.
-Business and other commercial use needs a commercial license: write to support@timetar.org.
-You may not modify, decompile, resell or redistribute the program. See [LICENSE.md](LICENSE.md).
+| | Free | Pro | Business | Enterprise |
+|---|---|---|---|---|
+| Price | $0 | $19 one-time | $39 per seat / year | on request |
+| Use | personal, non-commercial | personal | commercial | commercial, large teams |
+| Time-locked archives, password, 2FA | ✓ | ✓ | ✓ | ✓ |
+| Open any archive, incl. with triggers | ✓ | ✓ | ✓ | ✓ |
+| Create triggers | | up to 30 active | 100 active per seat | 5× Business |
+| Ads | strip in the program | none | none | none |
+| Devices | any | 3 | 1 per seat + 1 | 1 per seat + 1 |
 
-© 2026 TimeTAR. All rights reserved.
+Buy a key at [timetar.org/pricing](https://timetar.org/pricing) with cryptocurrency; it is issued automatically once the payment is confirmed. Enter it in **Help → License** (or `ttar license activate <key>`).
+
+TimeTAR is proprietary software, not open source. You may not modify, decompile, resell or redistribute the program, or share license keys. See [LICENSE.md](LICENSE.md).
