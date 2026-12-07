@@ -6,7 +6,7 @@ This agreement covers the TimeTAR software: the TimeTAR program, the TimeTAR Set
 
 ## 1. Personal use is free
 
-You may download, install and use the free edition of the Software free of charge for personal, non-commercial purposes, on any number of your own devices. The free edition shows an ad strip and cannot create triggers; it can open any archive, including archives with triggers.
+You may download, install and use the free edition of the Software free of charge for personal, non-commercial purposes, on any number of your own devices. The free edition shows an ad strip, limits the unlock date of a new archive to at most one year ahead, and cannot create triggers; it can open any archive, including archives with triggers.
 
 ## 2. Paid editions and commercial use
 

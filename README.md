@@ -106,6 +106,7 @@ Dates: `YYYY-MM-DD HH:MM`, `DD.MM.YYYY HH:MM`, RFC 3339 or relative: `+10m`, `+2
 | Price | $0 | $19 one-time | $39 per seat / year | on request |
 | Use | personal, non-commercial | personal | commercial | commercial, large teams |
 | Time-locked archives, password, 2FA | ✓ | ✓ | ✓ | ✓ |
+| Latest unlock date | 1 year ahead | no limit | no limit | no limit |
 | Open any archive, incl. with triggers | ✓ | ✓ | ✓ | ✓ |
 | Create triggers | | up to 30 active | 100 active per seat | 5× Business |
 | Ads | strip in the program | none | none | none |
